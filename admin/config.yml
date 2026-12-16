@@ -1,0 +1,221 @@
+# Site editor (Sveltia CMS) settings. Open https://gitnharamati.github.io/admin/ to use it.
+# Sign-in needs a GitHub token with write access to this repository, so only you can save.
+# Every save is a commit to the main branch, which redeploys the site in about 3 minutes.
+# Docs: https://sveltiacms.app/docs
+
+backend:
+  name: github
+  repo: gitnharamati/gitnharamati.github.io
+  branch: main
+  auth_methods: [token]
+  commit_messages:
+    create: "Add {{collection}} “{{slug}}” (site editor)"
+    update: "Update {{collection}} “{{slug}}” (site editor)"
+    delete: "Delete {{collection}} “{{slug}}” (site editor)"
+    uploadMedia: "Upload “{{path}}” (site editor)"
+    deleteMedia: "Delete “{{path}}” (site editor)"
+
+app_title: Nir's site editor
+site_url: https://gitnharamati.github.io
+media_folder: assets/img
+public_folder: /assets/img
+
+collections:
+  - name: posts
+    label: Blog posts
+    label_singular: Blog post
+    description: Politics and policy essays, and personal musings.
+    folder: _posts
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    preview_path: "blog/{{year}}/{{slug}}/"
+    summary: "{{title}} · {{categories}} · {{date | date('YYYY-MM-DD')}}"
+    sortable_fields:
+      fields: [date, title]
+      default: { field: date, direction: descending }
+    view_groups:
+      - { label: Blog, field: categories }
+    fields:
+      - { name: layout, widget: hidden, default: post }
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, format: "YYYY-MM-DD HH:mm:ssZZ" }
+      - { name: description, label: Short description, widget: string, required: false, hint: Shown under the title in post lists. }
+      - name: categories
+        label: Blog
+        widget: select
+        options:
+          - { label: Politics & policy, value: politics }
+          - { label: Personal musings, value: musings }
+        default: politics
+      - { name: tags, label: Tags, widget: string, required: false, hint: "Separate with spaces, e.g. canada policy housing" }
+      - { name: related_posts, widget: hidden, default: false }
+      - name: toc
+        label: Table of contents
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - name: sidebar
+            label: Show a sidebar table of contents
+            widget: select
+            required: false
+            options: [left, right]
+      - { name: body, label: Text, widget: markdown }
+
+  - name: projects
+    label: Projects
+    label_singular: Project
+    description: Programming projects. Lower importance numbers are listed first.
+    folder: _projects
+    create: true
+    slug: "{{importance}}_{{slug}}"
+    preview_path: "projects/{{filename}}/"
+    summary: "{{title}} · {{category}}"
+    sortable_fields:
+      fields: [importance, title]
+      default: { field: importance, direction: ascending }
+    fields:
+      - { name: layout, widget: hidden, default: page }
+      - { name: title, label: Title, widget: string }
+      - { name: description, label: Short description, widget: string }
+      - { name: importance, label: Order, widget: number, value_type: int, default: 1, min: 1, hint: "1 is listed first." }
+      - name: category
+        label: Category
+        widget: select
+        options: [data, research, web]
+      - { name: github, label: GitHub URL, widget: string, required: false }
+      - { name: img, label: Card image, widget: image, required: false }
+      - { name: body, label: Text, widget: markdown }
+
+  - name: news
+    label: MSc research log
+    label_singular: Log entry
+    description: Short dated updates. Start the text with "MSc:" to show it in the research log on the MSc page; every entry also appears on the home page.
+    folder: _news
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{hour}}{{minute}}"
+    identifier_field: date
+    summary: "{{date | date('YYYY-MM-DD')}}"
+    sortable_fields:
+      fields: [date]
+      default: { field: date, direction: descending }
+    fields:
+      - { name: layout, widget: hidden, default: post }
+      - { name: date, label: Date, widget: datetime, format: "YYYY-MM-DD HH:mm:ssZZ" }
+      - { name: inline, widget: hidden, default: true }
+      - { name: related_posts, widget: hidden, default: false }
+      - { name: body, label: Text, widget: markdown, default: "MSc: " }
+
+  - name: pages
+    label: Pages and settings
+    files:
+      - name: about
+        label: About (home page)
+        file: _pages/about.md
+        preview_path: ""
+        fields:
+          - { name: layout, widget: hidden, default: about }
+          - { name: title, widget: hidden, default: about }
+          - { name: permalink, widget: hidden, default: / }
+          - { name: subtitle, label: Subtitle, widget: string, hint: "One line under your name. HTML links are allowed." }
+          - name: profile
+            label: Profile
+            widget: object
+            fields:
+              - { name: align, widget: hidden, default: right }
+              - name: image
+                label: Photo file name
+                widget: string
+                hint: "A file in assets/img, e.g. prof_pic.jpg. Upload a new photo from the Assets tab first."
+              - { name: image_circular, label: Round photo, widget: boolean, default: true }
+              - { name: more_info, label: Text beside the photo, widget: text, required: false, hint: "HTML, e.g. <p>Sudbury, Ontario, Canada</p>" }
+          - { name: selected_papers, widget: hidden, default: false }
+          - { name: social, label: Show social icons, widget: boolean, default: true }
+          - name: announcements
+            label: MSc updates box
+            widget: object
+            collapsed: true
+            fields:
+              - { name: enabled, label: Show, widget: boolean, default: true }
+              - { name: scrollable, label: Scrollable, widget: boolean, default: true }
+              - { name: limit, label: How many, widget: number, value_type: int, default: 5 }
+          - name: latest_posts
+            label: Latest posts box
+            widget: object
+            collapsed: true
+            fields:
+              - { name: enabled, label: Show, widget: boolean, default: true }
+              - { name: scrollable, label: Scrollable, widget: boolean, default: true }
+              - { name: limit, label: How many, widget: number, value_type: int, default: 3 }
+          - { name: body, label: Bio, widget: markdown }
+
+      - name: msc
+        label: MSc progress page
+        file: _data/msc.yml
+        preview_path: msc/
+        fields:
+          - { name: program, label: Program, widget: string }
+          - { name: university, label: University, widget: string }
+          - { name: thesis_title, label: Thesis title, widget: string }
+          - { name: supervisor, label: Supervisor, widget: string, required: false, hint: Leave empty to keep it private. }
+          - { name: overall_percent, label: Overall progress (%), widget: number, value_type: int, min: 0, max: 100 }
+          - { name: current_stage, label: Current stage, widget: string }
+          - name: stats
+            label: Stat boxes
+            widget: list
+            fields:
+              - { name: value, label: Value, widget: string }
+              - { name: label, label: Label, widget: string }
+          - name: milestones
+            label: Timeline
+            widget: list
+            summary: "{{when}}: {{what}}"
+            fields:
+              - { name: when, label: When, widget: string }
+              - { name: what, label: What, widget: string }
+              - { name: note, label: Note, widget: string, required: false }
+              - name: status
+                label: Status
+                widget: select
+                options: [done, now, next]
+          - name: courses
+            label: Courses
+            widget: list
+            summary: "{{name}} ({{term}})"
+            fields:
+              - { name: name, label: Course, widget: string }
+              - { name: term, label: Term, widget: string }
+              - { name: status, label: Status, widget: string }
+          - name: outputs
+            label: Outputs (posters, papers, code)
+            widget: list
+            summary: "{{text}}"
+            fields:
+              - { name: text, label: Text, widget: string }
+              - { name: url, label: Link, widget: string, required: false }
+
+      - name: navigation
+        label: Top menu
+        file: _data/navigation.json
+        format: json
+        fields:
+          - { name: _help, widget: hidden }
+          - name: menu
+            label: Menu
+            label_singular: Menu entry
+            widget: list
+            hint: "An entry with 2 or more sub-items becomes a dropdown. Use the title “divider” for a line inside a dropdown."
+            summary: "{{title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: url, label: Link, widget: string, required: false, hint: Leave empty for a dropdown. }
+              - { name: hidden, label: Hide this entry, widget: boolean, required: false }
+              - name: items
+                label: Dropdown items
+                label_singular: Dropdown item
+                widget: list
+                required: false
+                summary: "{{title}}"
+                fields:
+                  - { name: title, label: Title, widget: string }
+                  - { name: url, label: Link, widget: string, required: false }
