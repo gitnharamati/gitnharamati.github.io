@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://gitnharamati.github.io/sitemap.xml
