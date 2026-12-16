@@ -6,7 +6,7 @@ subtitle: MSc student at <a href='https://laurentian.ca/'>Laurentian University<
 
 profile:
   align: right
-  image: about_pic.jpg # TODO: replace assets/img/prof_pic.jpg with your photo (placeholder "N" for now)
+  image: prof_pic.jpg # TODO: replace assets/img/prof_pic.jpg with your photo (placeholder "N" for now)
   image_circular: true
   more_info: >
     <p>Sudbury, Ontario</p>
