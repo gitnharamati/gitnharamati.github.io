@@ -1,0 +1,61 @@
+# MSc progress data. Edit this file to update the MSc page; no HTML needed.
+# Every value below is a PLACEHOLDER / GUESS. Replace with your real details.
+program: MSc in Computational Sciences # GUESS
+university: Laurentian University
+thesis_title: Working title goes here
+supervisor: "" # leave empty to keep it private
+overall_percent: 35
+current_stage: Literature review and proposal draft
+stats:
+  - value: "35%"
+    label: Overall progress
+  - value: "3 / 4"
+    label: Courses completed
+  - value: Spring 2027
+    label: "Next: proposal defence"
+  - value: Aug 2028
+    label: Target completion
+# status: done | now | next
+milestones:
+  - when: Sep 2025
+    what: Started the program
+    status: done
+  - when: Dec 2025
+    what: Supervisor and topic confirmed
+    status: done
+  - when: Apr 2026
+    what: First-year coursework complete
+    status: done
+  - when: Now
+    what: Literature review and proposal draft
+    note: About 60% of the review written
+    status: now
+  - when: Spring 2027
+    what: Proposal defence
+    status: next
+  - when: "2027"
+    what: Experiments and data collection
+    status: next
+  - when: Early 2028
+    what: Thesis writing
+    status: next
+  - when: Summer 2028
+    what: Thesis defence
+    status: next
+courses:
+  - name: Research methods
+    term: Fall 2025
+    status: Done
+  - name: Machine learning
+    term: Fall 2025
+    status: Done
+  - name: Advanced algorithms
+    term: Winter 2026
+    status: Done
+  - name: Graduate seminar
+    term: 2026–27
+    status: In progress
+outputs:
+  - text: Poster at a placeholder conference, 2026
+  - text: "Code: thesis-pipeline"
+    url: /projects/3_thesis-pipeline/
