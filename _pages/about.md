@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg # TODO: replace assets/img/prof_pic.jpg with your photo (placeholder "N" for now)
   image_circular: true
   more_info: >
-    <p>Sudbury, Ontario</p>
+    <p>Sudbury, Ontario, Canada</p>
 
 selected_papers: false
 social: true
