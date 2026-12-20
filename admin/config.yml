@@ -82,7 +82,7 @@ collections:
       - name: category
         label: Category
         widget: select
-        options: [data, research, web]
+        options: [security, software, tools]
       - { name: github, label: GitHub URL, widget: string, required: false }
       - { name: img, label: Card image, widget: image, required: false }
       - { name: body, label: Text, widget: markdown }
@@ -90,7 +90,7 @@ collections:
   - name: news
     label: MSc research log
     label_singular: Log entry
-    description: Short dated updates. Start the text with "MSc:" to show it in the research log on the MSc page; every entry also appears on the home page.
+    description: Short dated updates shown on the home page (turn on the news box in the About page settings).
     folder: _news
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{hour}}{{minute}}"
@@ -150,34 +150,13 @@ collections:
           - { name: body, label: Bio, widget: markdown }
 
       - name: msc
-        label: MSc progress page
+        label: MSc page
         file: _data/msc.yml
         preview_path: msc/
         fields:
           - { name: program, label: Program, widget: string }
           - { name: university, label: University, widget: string }
-          - { name: thesis_title, label: Thesis title, widget: string }
-          - { name: supervisor, label: Supervisor, widget: string, required: false, hint: Leave empty to keep it private. }
-          - { name: overall_percent, label: Overall progress (%), widget: number, value_type: int, min: 0, max: 100 }
-          - { name: current_stage, label: Current stage, widget: string }
-          - name: stats
-            label: Stat boxes
-            widget: list
-            fields:
-              - { name: value, label: Value, widget: string }
-              - { name: label, label: Label, widget: string }
-          - name: milestones
-            label: Timeline
-            widget: list
-            summary: "{{when}}: {{what}}"
-            fields:
-              - { name: when, label: When, widget: string }
-              - { name: what, label: What, widget: string }
-              - { name: note, label: Note, widget: string, required: false }
-              - name: status
-                label: Status
-                widget: select
-                options: [done, now, next]
+          - { name: intro, label: Intro, widget: text }
           - name: courses
             label: Courses
             widget: list
@@ -185,14 +164,9 @@ collections:
             fields:
               - { name: name, label: Course, widget: string }
               - { name: term, label: Term, widget: string }
-              - { name: status, label: Status, widget: string }
-          - name: outputs
-            label: Outputs (posters, papers, code)
-            widget: list
-            summary: "{{text}}"
-            fields:
-              - { name: text, label: Text, widget: string }
-              - { name: url, label: Link, widget: string, required: false }
+              - { name: status, label: Status, widget: string, required: false }
+              - { name: built, label: What I built, widget: string, required: false }
+              - { name: project, label: Project page link, widget: string, required: false, hint: "For example /projects/2_home-decor-store/" }
 
       - name: navigation
         label: Top menu

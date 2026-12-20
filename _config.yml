@@ -2,19 +2,19 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Nir Haramati # GUESS: first name only; set last_name below to show your full name
+title: Nir Haramati
 first_name: Nir
 middle_name:
 last_name: Haramati
-contact_note: > # GUESS
-  Email is the best way to reach me.
+contact_note: >
+  My code is on GitHub.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Writing on politics and policy, programming projects, and MSc progress at Laurentian University.
+  Programming projects, MSc coursework at Laurentian University, and my blog on politics and democracy.
 footer_text: >
   Views are my own. Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a>, hosted free on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: politics, policy, programming, Laurentian University, MSc
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: 📝 # GUESS
+icon: 📝
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
 url: https://gitnharamati.github.io # or your custom domain later
@@ -135,7 +135,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Blog
-blog_description: Essays and notes on politics and public policy # GUESS: Canadian focus
+blog_description: News and commentary on threats to democracy, plus my own notes
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -171,13 +171,12 @@ disqus_shortname: al-folio # put your disqus shortname
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
 # Optional: Set default categories and tags for posts from each source.
-external_sources: []
-# To show posts from your existing Blogger blog in the politics blog, replace the line above with
-# (TODO: put in your Blogger address):
-# external_sources:
-#   - name: Blogger
-#     rss_url: https://YOUR-BLOG.blogspot.com/feeds/posts/default?alt=rss
-#     categories: [politics]
+# The latest posts from Democracy gone Astray appear in the politics blog and link back to Blogger.
+# They refresh each time the site rebuilds.
+external_sources:
+  - name: Democracy gone Astray
+    rss_url: https://democracyastray.blogspot.com/feeds/posts/default?alt=rss&max-results=10
+    categories: [politics]
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -335,7 +334,7 @@ jekyll-archives:
       tags: "/blog/:type/:name/"
       categories: "/blog/:type/:name/"
 
-display_tags: ["canada", "policy", "housing", "elections"] # GUESS: topic list
+display_tags: []
 display_categories: ["politics", "musings"]
 
 # -----------------------------------------------------------------------------

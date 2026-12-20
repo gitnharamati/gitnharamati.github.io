@@ -11,7 +11,7 @@ title: Politics & policy
 
 <div class="header-bar">
     <h1>Politics & policy</h1>
-    <h2>Essays and notes on politics and public policy.</h2>
+    <h2>The latest posts from my blog <a href="https://democracyastray.blogspot.com/">Democracy gone Astray</a>, on threats to democracy.</h2>
   </div>
   <p style="text-align:center"><a href="{{ '/blog/' | relative_url }}">all posts</a> · <a href="{{ '/blog/musings/' | relative_url }}">personal musings</a></p>
 

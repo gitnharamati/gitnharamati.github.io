@@ -2,20 +2,19 @@
 layout: about
 title: about
 permalink: /
-subtitle: MSc student at <a href='https://laurentian.ca/'>Laurentian University</a>, Sudbury · writing on politics and policy · building software
+subtitle: MSc student in Computational Sciences at <a href='https://laurentian.ca/'>Laurentian University</a> · building software · following politics and democracy
 
 profile:
   align: right
-  image: prof_pic.jpg # TODO: replace assets/img/prof_pic.jpg with your photo (placeholder "N" for now)
+  image: prof_pic.jpg
   image_circular: true
-  more_info: >
-    <p>Sudbury, Ontario, Canada</p>
+  more_info: ""
 
 selected_papers: false
 social: true
 
 announcements:
-  enabled: true # MSc updates from the _news folder
+  enabled: false # turn on once you add files to _news/
   scrollable: true
   limit: 5
 
@@ -25,14 +24,14 @@ latest_posts:
   limit: 3
 ---
 
-<!-- GUESS: placeholder bio. Replace with a few lines in your own voice. -->
+Hi, I'm Nir. I'm doing a course-based MSc in Computational Sciences at Laurentian University, where my recent work has been on AI security, software requirements and game design.
 
-Hi, I'm Nir. I write about politics and public policy, build software in my spare time, and I'm working on an MSc at Laurentian University.
+Outside class I build small tools that solve my own problems, like a duplicate file finder and an app that turns articles I've saved in Gmail into posts on my blog. I also keep [Democracy gone Astray](https://democracyastray.blogspot.com/), a long-running blog that collects news and commentary on threats to democracy.
 
 On this site you'll find:
 
-- **[Blog]({{ '/blog/' | relative_url }})**: essays and short notes on politics and policy, with sources.
-- **[Projects]({{ '/projects/' | relative_url }})**: things I'm building, mostly on GitHub.
-- **[MSc progress]({{ '/msc/' | relative_url }})**: where my degree and thesis stand, with a dated research log.
+- **[Projects]({{ '/projects/' | relative_url }})**: things I've built, alone and with teams, mostly on GitHub.
+- **[MSc]({{ '/msc/' | relative_url }})**: the courses I've taken and what I built in them.
+- **[Blog]({{ '/blog/' | relative_url }})**: recent posts from Democracy gone Astray, plus my own notes.
 
-Views here are my own and don't represent Laurentian University or any employer.
+Views here are my own and don't represent Laurentian University.

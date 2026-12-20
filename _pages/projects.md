@@ -2,8 +2,8 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Things I am building, have built, or am poking at. Most of the code is on GitHub.
-display_categories: [data, research, web]
+description: Things I have built, alone and with teams. Most of the code is on GitHub.
+display_categories: [security, software, tools]
 horizontal: false
 ---
 

@@ -1,7 +1,6 @@
 # Social links shown on the home page, in this order.
 # See https://github.com/george-gca/jekyll-socials for all supported keys.
-# TODO: fill these in and remove the ones you don't want.
-email: you@example.com # TODO: the address you want public
-github_username: YOUR-GITHUB-USERNAME # TODO
-linkedin_username: YOUR-LINKEDIN # TODO (or delete this line)
+# email: add the address you want public
+github_username: gitnharamati
+# linkedin_username: add your LinkedIn username to show it
 rss_icon: true
