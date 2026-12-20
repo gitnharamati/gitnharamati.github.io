@@ -156,6 +156,7 @@ collections:
         fields:
           - { name: program, label: Program, widget: string }
           - { name: university, label: University, widget: string }
+          - { name: gpa, label: Cumulative GPA, widget: string, required: false }
           - { name: intro, label: Intro, widget: text }
           - { name: credits, label: Credits line, widget: string, required: false }
           - name: courses
