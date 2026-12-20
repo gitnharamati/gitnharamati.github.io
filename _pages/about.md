@@ -5,7 +5,7 @@ permalink: /
 subtitle: MSc student in Computational Sciences at <a href='https://laurentian.ca/'>Laurentian University</a> · building software · following politics and democracy
 profile:
   align: right
-  image: portraits/portrait_001.WEBP
+  image: portraits/portrait_001.webp
   image_circular: true
   more_info: ''
 selected_papers: false
