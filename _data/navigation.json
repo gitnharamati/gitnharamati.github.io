@@ -2,13 +2,13 @@
   "_help": "Top menu. Order here = order on screen. An entry with 2+ items becomes a dropdown; with 1 item it is a plain link. Use {\"title\": \"divider\"} for a line inside a dropdown. Set \"hidden\": true to hide an entry without deleting it. URLs with :// open in a new tab.",
   "menu": [
     {
-      "title": "about",
+      "title": "About",
       "url": "/",
       "hidden": false,
       "items": []
     },
     {
-      "title": "blog",
+      "title": "Blog(s)",
       "url": "",
       "hidden": false,
       "items": [
@@ -35,7 +35,7 @@
       ]
     },
     {
-      "title": "projects",
+      "title": "Projects",
       "url": "/projects/",
       "hidden": false,
       "items": []
