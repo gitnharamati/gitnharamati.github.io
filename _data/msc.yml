@@ -1,6 +1,7 @@
 # MSc page data. Edit this file (or use the editor at /admin/) to update the MSc page; no HTML needed.
 program: Course-based MSc in Computational Sciences
 university: Laurentian University
+gpa: "7.33"
 intro: I'm in the course-based MSc in Computational Sciences at Laurentian University. This page lists my courses and the projects that came out of them.
 credits: 27 of 30 credits done, in progress or registered
 # One entry per course, oldest term first.
