@@ -55,6 +55,9 @@ on:
       - "!docs/FAQ.md"
       - "!docs/INSTALL.md"
       - "!README.md"
+  schedule:
+    # Rebuild daily at 11:00 UTC (6 AM Toronto in winter, 7 AM in summer) to pull in new Democracy gone Astray posts
+    - cron: "0 11 * * *"
   workflow_dispatch:
 
 permissions:
