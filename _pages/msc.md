@@ -12,7 +12,7 @@ description: My courses and the projects that came out of them.
   .msc-table th, .msc-table td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid var(--global-divider-color); }
 </style>
 
-**{{ m.program }}**, {{ m.university }}
+**{{ m.program }}**, {{ m.university }}{% if m.credits %}<br>{{ m.credits }}{% endif %}
 
 {{ m.intro }}
 

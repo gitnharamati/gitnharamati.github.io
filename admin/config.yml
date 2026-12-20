@@ -157,6 +157,7 @@ collections:
           - { name: program, label: Program, widget: string }
           - { name: university, label: University, widget: string }
           - { name: intro, label: Intro, widget: text }
+          - { name: credits, label: Credits line, widget: string, required: false }
           - name: courses
             label: Courses
             widget: list
@@ -164,7 +165,7 @@ collections:
             fields:
               - { name: name, label: Course, widget: string }
               - { name: term, label: Term, widget: string }
-              - { name: status, label: Status, widget: string, required: false }
+              - { name: status, label: Status, widget: select, options: [Done, In progress, To do], required: false }
               - { name: built, label: What I built, widget: string, required: false }
               - { name: project, label: Project page link, widget: string, required: false, hint: "For example /projects/2_home-decor-store/" }
 

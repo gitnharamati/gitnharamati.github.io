@@ -2,15 +2,41 @@
 program: Course-based MSc in Computational Sciences
 university: Laurentian University
 intro: I'm in the course-based MSc in Computational Sciences at Laurentian University. This page lists my courses and the projects that came out of them.
-# One entry per course. "built" is optional; "project" is an optional link to a page on this site.
+credits: 27 of 30 credits done, in progress or registered
+# One entry per course, oldest term first.
+# status: Done (graded) | In progress (taken, no grade yet) | To do (not started)
+# "built" is optional; "project" is an optional link to a page on this site.
 courses:
-  - name: Software Development Life Cycle (CPSC_5401EL)
+  - name: Network Forensics
+    term: Winter 2026
+    status: Done
+  - name: Ethical Hacking
+    term: Winter 2026
+    status: Done
+  - name: Computer Ethics
+    term: Spring 2026
+    status: Done
+  - name: Advanced Game Design
     term: Fall 2026
-    status: Completed
+    status: In progress
+    built: Future Land
+    project: /projects/3_future-land/
+  - name: Software Development Life Cycle
+    term: Fall 2026
+    status: In progress
     built: Home Décor Store, as business analyst
     project: /projects/2_home-decor-store/
-  - name: Applied AI Agents for Cybersecurity Operations (CPSC-5451EL)
+  - name: AI/ML in Cybersecurity
     term: Fall 2026
-    status: ""
+    status: In progress
     built: NorthStar Trust Agent
     project: /projects/1_northstar-trust-agent/
+  - name: Research Methods
+    term: Winter 2027
+    status: To do
+  - name: Introduction to Computational Science
+    term: Winter 2027
+    status: To do
+  - name: Human-Computer Interaction
+    term: Winter 2027
+    status: To do
