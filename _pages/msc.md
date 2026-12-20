@@ -19,10 +19,10 @@ description: My courses and the projects that came out of them.
 ## Courses
 
 <table class="msc-table">
-  <thead><tr><th>Course</th><th>Term</th><th>Status</th><th>What I built</th></tr></thead>
+  <thead><tr><th>Course</th><th>Term</th><th>Status</th><th>Grade</th><th>What I built</th></tr></thead>
   <tbody>
   {% for c in m.courses %}
-    <tr><td>{{ c.name }}</td><td>{{ c.term }}</td><td>{{ c.status }}</td><td>{% if c.project and c.project != "" %}<a href="{{ c.project | relative_url }}">{{ c.built }}</a>{% else %}{{ c.built }}{% endif %}</td></tr>
+    <tr><td>{{ c.name }}</td><td>{{ c.term }}</td><td>{{ c.status }}</td><td>{{ c.grade }}</td><td>{% if c.project and c.project != "" %}<a href="{{ c.project | relative_url }}">{{ c.built }}</a>{% else %}{{ c.built }}{% endif %}</td></tr>
   {% endfor %}
   </tbody>
 </table>

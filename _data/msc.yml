@@ -5,17 +5,20 @@ intro: I'm in the course-based MSc in Computational Sciences at Laurentian Unive
 credits: 27 of 30 credits done, in progress or registered
 # One entry per course, oldest term first.
 # status: Done (graded) | In progress (taken, no grade yet) | To do (not started)
-# "built" is optional; "project" is an optional link to a page on this site.
+# "grade" is optional (letter grade once posted); "built" is optional; "project" is an optional link to a page on this site.
 courses:
   - name: Network Forensics
     term: Winter 2026
     status: Done
+    grade: A-
   - name: Ethical Hacking
     term: Winter 2026
     status: Done
+    grade: B
   - name: Computer Ethics
     term: Spring 2026
     status: Done
+    grade: A-
   - name: Advanced Game Design
     term: Fall 2026
     status: In progress
