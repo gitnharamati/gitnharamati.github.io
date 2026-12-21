@@ -41,10 +41,19 @@
       "items": []
     },
     {
-      "title": "MSc",
-      "url": "/msc/",
+      "title": "Academic",
+      "url": "",
       "hidden": false,
-      "items": []
+      "items": [
+        {
+          "title": "MSc",
+          "url": "/msc/"
+        },
+        {
+          "title": "PhD",
+          "url": "/phd/"
+        }
+      ]
     },
     {
       "title": "Papers",
