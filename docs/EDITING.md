@@ -1,7 +1,7 @@
 # Editing the site in the browser
 
 The site has a login-protected editor at **https://gitnharamati.github.io/admin/** (Sveltia CMS, free, no server).
-It edits blog posts, projects, the MSc research log, the About page, the MSc page data, the top menu, and other pages such as PhD (under **Other pages**, where you can also add a new page).
+It edits blog posts, projects, the MSc research log, the About page, the MSc page data, the top menu, PhD research files, and other pages such as PhD (under **Other pages**, where you can also add a new page).
 Each save is a commit to `main`, and the deploy workflow republishes the site in about 3 minutes.
 
 ## One-time setup: make your sign-in token
@@ -23,6 +23,20 @@ If the token leaks or expires, delete it on the same GitHub page and make a new 
 3. Open **Pages and settings → Top menu** and add an entry that links to that web address.
 
 Other pages lists only pages marked `editor: true` in their front matter. The About, MSc, Projects and blog pages are not in it, because they are templates; edit those through their own entries or on GitHub. Pages can't be deleted from the editor, so the PhD page can't be removed by accident; hide one from the menu instead, or delete its file on GitHub.
+
+## PhD research files (PDFs and bibliography)
+
+The PhD page has a **Research library** with two tabs, PDFs and Bibliography. They list whatever is in two folders, so there is no list to keep up to date:
+
+- `assets/pdf/phd/`: every `.pdf` becomes a link. The file name is the link text, with `_` and `-` shown as spaces, so name files like `Floridi 2018 AI4People.pdf`.
+- `assets/bibliography/phd/`: every entry in every `.bib` file is listed, sorted by first author: authors, year, title, journal or publisher. The title links to the entry's `url`, or to its `doi` if it has no `url`. A `note` or `annote` field shows as a line under the entry. Each `.bib` file is also linked as a raw file. For a web article, use `@misc{key, title={...}, author={...}, year={...}, howpublished={Site name}, url={https://...}}`.
+
+All links open in a new browser tab. To add files:
+
+- **Site editor:** open **PhD research files → PDFs** (or **Bibliography**), click **Add**, upload the file, and save. The upload goes into the right folder; the list saved alongside it is only a record and is not used by the page.
+- **GitHub or local git:** drop the file into the folder and commit to `main`.
+
+Either way the site rebuilds in about 3 minutes. To remove a file, delete it from the folder on GitHub. A `.bib` entry that can't be parsed is skipped, and its file is marked "(some entries couldn't be read)" instead of breaking the build. The code is in `_plugins/phd_research.rb` and `_includes/phd_research.liquid`.
 
 ## Notes
 

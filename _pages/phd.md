@@ -6,6 +6,12 @@ editor: true
 description: My PhD project. First up, a review of AI ethics frameworks.
 ---
 
+## Research library
+
+Papers and sources for the PhD project. Links open in a new tab.
+
+{% include phd_research.liquid %}
+
 ## Ethical frameworks for AI development and implementation
 
 _Literature review and annotated bibliography, December 2026_
