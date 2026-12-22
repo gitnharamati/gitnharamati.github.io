@@ -131,6 +131,41 @@ collections:
       - { name: description, label: Short description, widget: string, required: false, hint: Shown under the title. }
       - { name: body, label: Text, widget: markdown }
 
+  - name: phd_research
+    label: PhD research files
+    description: >-
+      Upload PDFs and .bib files for the PhD page's Research library. The page lists every file in
+      assets/pdf/phd/ and assets/bibliography/phd/ by itself, so the lists here are only a record of uploads.
+    files:
+      - name: pdfs
+        label: PDFs
+        file: _data/phd_uploads/pdfs.yml
+        media_folder: /assets/pdf/phd
+        public_folder: /assets/pdf/phd
+        preview_path: phd/
+        fields:
+          - name: files
+            label: PDFs
+            label_singular: PDF
+            widget: list
+            required: false
+            hint: Click Add PDF, upload the file, then save. The file name becomes the link text, e.g. Floridi 2018 AI4People.pdf.
+            field: { name: file, label: PDF, widget: file, accept: ".pdf,application/pdf" }
+      - name: bibliography
+        label: Bibliography (.bib files)
+        file: _data/phd_uploads/bibliography.yml
+        media_folder: /assets/bibliography/phd
+        public_folder: /assets/bibliography/phd
+        preview_path: phd/
+        fields:
+          - name: files
+            label: BibTeX files
+            label_singular: .bib file
+            widget: list
+            required: false
+            hint: Each entry's title links to its url, or its doi if there's no url. Add a note or annote field to show a line under it.
+            field: { name: file, label: .bib file, widget: file, accept: ".bib" }
+
   - name: pages
     label: Pages and settings
     files:
