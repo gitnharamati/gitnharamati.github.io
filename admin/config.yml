@@ -106,6 +106,31 @@ collections:
       - { name: related_posts, widget: hidden, default: false }
       - { name: body, label: Text, widget: markdown, default: "MSc: " }
 
+  - name: other_pages
+    label: Other pages
+    label_singular: Page
+    description: Pages such as PhD. Add a page here, then link it from Pages and settings → Top menu.
+    folder: _pages
+    create: true
+    delete: false
+    filter: { field: editor, value: true }
+    slug: "{{slug}}"
+    preview_path: "{{permalink}}"
+    summary: "{{title}} · {{permalink}}"
+    fields:
+      - { name: layout, widget: hidden, default: page }
+      - { name: editor, widget: hidden, default: true }
+      - { name: title, label: Title, widget: string }
+      - {
+          name: permalink,
+          label: Web address,
+          widget: string,
+          pattern: ["^/.*/$", "Start and end with a slash, e.g. /papers/"],
+          hint: "For example /papers/. Must not be used by another page.",
+        }
+      - { name: description, label: Short description, widget: string, required: false, hint: Shown under the title. }
+      - { name: body, label: Text, widget: markdown }
+
   - name: pages
     label: Pages and settings
     files:
@@ -128,7 +153,7 @@ collections:
                 widget: string
                 hint: "A file in assets/img, e.g. prof_pic.jpg. Upload a new photo from the Assets tab first."
               - { name: image_circular, label: Round photo, widget: boolean, default: true }
-              - { name: more_info, label: Text beside the photo, widget: text, required: false, hint: "HTML, e.g. <p>Sudbury, Ontario, Canada</p>" }
+              - { name: more_info, label: Text beside the photo, widget: text, required: false, hint: "HTML, e.g. <p>Toronto, Ontario, Canada</p>" }
           - { name: selected_papers, widget: hidden, default: false }
           - { name: social, label: Show social icons, widget: boolean, default: true }
           - name: announcements
