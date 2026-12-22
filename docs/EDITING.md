@@ -51,3 +51,7 @@ Either way the site rebuilds in about 3 minutes, and again every morning at 6 AM
 - Saving a page through the editor rewrites its front matter, so `# comments` inside it are dropped. The rich-text mode may also restyle Markdown punctuation (for example `_italic_` to `*italic*`) without changing the text; switch the Text field to plain Markdown if you'd rather edit the source as is.
 - `_config.yml` (site name, social links) is not in the editor on purpose: it is long, full of comments, and one typo stops the site from building. Edit it on GitHub.
 - Editor settings live in `admin/config.yml`.
+
+## Tests
+
+`bundle exec ruby test/run.rb` checks the PhD research page, the menu, the MSc table and the site editor's settings. GitHub runs it on every push (Actions → **Site tests**). A failure there doesn't stop the site from publishing; it tells you that something, such as a menu link to a page that doesn't exist, needs a look.
