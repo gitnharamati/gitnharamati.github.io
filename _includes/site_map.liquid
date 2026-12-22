@@ -1,0 +1,43 @@
+{%- comment -%}
+  Site map built from the top menu (_data/navigation.json), so the About page follows the menu:
+  add, rename, hide or reorder a menu entry and this list changes with it. Each internal link shows
+  its page's `description` from front matter when it has one. Use with {% include site_map.liquid %}.
+{%- endcomment -%}
+<ul class="site-map">
+  {%- for entry in site.data.navigation.menu -%}
+    {%- if entry.hidden %}{% continue %}{% endif -%}
+    {%- assign real_items = entry.items | where_exp: 'i', 'i.title != "divider"' -%}
+    {%- if entry.items and real_items.size > 1 %}
+      <li>
+        <strong>{{ entry.title }}</strong>
+        <ul>
+          {%- for child in real_items -%}
+            {%- assign target = site.pages | where: 'url', child.url | first %}
+            <li>
+              {% if child.url contains '://' -%}
+                <a href="{{ child.url }}" target="_blank" rel="noopener">{{ child.title }}</a>
+              {%- else -%}
+                <a href="{{ child.url | relative_url }}">{{ child.title }}</a>
+              {%- endif -%}
+              {%- if target.description %}: {{ target.description }}{% endif %}
+            </li>
+          {%- endfor %}
+        </ul>
+      </li>
+    {%- else -%}
+      {%- if entry.items and real_items.size == 1 %}{% assign link = real_items.first.url %}{% else %}{% assign link = entry.url %}{% endif -%}
+      {%- if link == '/' or link == '' or link == null %}{% continue %}{% endif -%}
+      {%- assign target = site.pages | where: 'url', link | first %}
+      <li>
+        <strong>
+          {%- if link contains '://' -%}
+            <a href="{{ link }}" target="_blank" rel="noopener">{{ entry.title }}</a>
+          {%- else -%}
+            <a href="{{ link | relative_url }}">{{ entry.title }}</a>
+          {%- endif -%}
+        </strong>
+        {%- if target.description %}: {{ target.description }}{% endif %}
+      </li>
+    {%- endif -%}
+  {%- endfor %}
+</ul>

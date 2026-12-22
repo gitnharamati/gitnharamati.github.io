@@ -36,7 +36,14 @@ All links open in a new browser tab. To add files:
 - **Site editor:** open **PhD research files → PDFs** (or **Bibliography**), click **Add**, upload the file, and save. The upload goes into the right folder; the list saved alongside it is only a record and is not used by the page.
 - **GitHub or local git:** drop the file into the folder and commit to `main`.
 
-Either way the site rebuilds in about 3 minutes. To remove a file, delete it from the folder on GitHub. A `.bib` entry that can't be parsed is skipped, and its file is marked "(some entries couldn't be read)" instead of breaking the build. The code is in `_plugins/phd_research.rb` and `_includes/phd_research.liquid`.
+Either way the site rebuilds in about 3 minutes, and again every morning at 6 AM. To remove a file, delete it from the folder on GitHub. Files over about 10 MB are more reliable to add with git than through the editor.
+
+**Rights check.** On every build, each PDF's first and last pages are read (with `pdftotext`). A PDF that says "all rights reserved", "exclusively licensed" or "under exclusive licence to" and has no Creative Commons or open-access notice is left out of the published site and listed in the Bibliography tab instead, linked by the DOI printed in it. The build log names each file it held back. A PDF with no readable text (a scan) is listed as usual, so check those yourself. The repository is public, so a held-back PDF can still be downloaded from GitHub; keep restricted PDFs out of the repository if that matters. For a better entry than the automatic one, add the work to a `.bib` file; a `.bib` entry with the same DOI replaces the automatic one. A `.bib` entry that can't be parsed is skipped, and its file is marked "(some entries couldn't be read)" instead of breaking the build. The code is in `_plugins/phd_research.rb` and `_includes/phd_research.liquid`.
+
+## Papers page and About page
+
+- **Papers** (`/papers/`) lists your own papers, posters and reports from `_bibliography/papers.bib`, one BibTeX entry each. Until that file has an entry, the page shows a short placeholder.
+- The **About** page's "On this site you'll find" list is built from the top menu, with each page's short description. Change the menu (Pages and settings → Top menu) and the list follows. Keep the `{% include site_map.liquid %}` line in the About text, or the list disappears.
 
 ## Notes
 

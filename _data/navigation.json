@@ -59,12 +59,7 @@
       "title": "Papers",
       "url": "/papers/",
       "hidden": false,
-      "items": [
-        {
-          "title": "Test",
-          "url": "/papers/test"
-        }
-      ]
+      "items": []
     }
   ]
 }
