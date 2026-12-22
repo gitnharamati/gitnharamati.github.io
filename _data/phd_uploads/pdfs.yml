@@ -1,2 +1,8 @@
-# Uploads made in the site editor (PhD research files). Not used by the page, which lists the folders directly.
-files: []
+files:
+  - /assets/pdf/phd/An Introduction to Ethics in Robotics and AI 978-3-030-51110-4.pdf
+  - /assets/pdf/phd/Embedding Artificial Intelligence into ERP Software 978-3-031-54249-7.pdf
+  - /assets/pdf/phd/Engineering Ethics of AI by Design 978-981-95-2909-4.pdf
+  - /assets/pdf/phd/Ethical approaches in designing autonomous and intelligent systems a comprehensive survey towards responsible development s00146-024-02040-9.pdf
+  - /assets/pdf/phd/Foundational Principles of AI Governance and Policy 978-3-032-05588-0.pdf
+  - /assets/pdf/phd/Societal Responsibility of Artificial Intelligence.pdf
+  - /assets/pdf/phd/Trustworthy Artificial Intelligence Implementation 978-3-031-18275-4.pdf
