@@ -1,6 +1,6 @@
 # Social links shown on the home page, in this order.
 # See https://github.com/george-gca/jekyll-socials for all supported keys.
-# email: add the address you want public
+email: nir.haramati@gmail.com
 github_username: gitnharamati
 # linkedin_username: add your LinkedIn username to show it
 rss_icon: true
