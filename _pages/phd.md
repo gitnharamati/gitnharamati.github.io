@@ -9,6 +9,8 @@ description: Early notes towards a PhD on ethical AI. This page is still being w
 ## Claude Notes & Research library
 
 {% include phd_notes.liquid %}
+---
+---
 
 Papers and sources for the PhD project. Links open in a new tab.
 
