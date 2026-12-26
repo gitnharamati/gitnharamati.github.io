@@ -40,6 +40,10 @@ Either way the site rebuilds in about 3 minutes, and again every morning at 6 AM
 
 **Rights check.** On every build, each PDF's first and last pages are read (with `pdftotext`). A PDF that says "all rights reserved", "exclusively licensed" or "under exclusive licence to" and has no Creative Commons or open-access notice is left out of the published site and listed in the Bibliography tab instead, linked by the DOI printed in it. The build log names each file it held back. A PDF with no readable text (a scan) is listed as usual, so check those yourself. The repository is public, so a held-back PDF can still be downloaded from GitHub; keep restricted PDFs out of the repository if that matters. For a better entry than the automatic one, add the work to a `.bib` file; a `.bib` entry with the same DOI replaces the automatic one. A `.bib` entry that can't be parsed is skipped, and its file is marked "(some entries couldn't be read)" instead of breaking the build. The code is in `_plugins/phd_research.rb` and `_includes/phd_research.liquid`.
 
+## PhD notes
+
+Below the library, the PhD page shows the Markdown files in `assets/MD/phd/`, one at a time, in a scrolling frame with numbered links above it. Start each file name with its number, for example `07 New note.md`: the number sets the order and is the link's text, and the rest of the name appears when you point at it. A file without a number comes last. Every `.md` file in that folder is public, and a link such as `/phd/#phd-note-3` opens that note directly. The code is in `_plugins/phd_notes.rb` and `_includes/phd_notes.liquid`.
+
 ## Papers page and About page
 
 - **Papers** (`/papers/`) lists your own papers, posters and reports from `_bibliography/papers.bib`, one BibTeX entry each. Until that file has an entry, the page shows a short placeholder.
@@ -54,4 +58,4 @@ Either way the site rebuilds in about 3 minutes, and again every morning at 6 AM
 
 ## Tests
 
-`bundle exec ruby test/run.rb` checks the PhD research page, the menu, the MSc table and the site editor's settings. GitHub runs it on every push (Actions → **Site tests**). A failure there doesn't stop the site from publishing; it tells you that something, such as a menu link to a page that doesn't exist, needs a look.
+`bundle exec ruby test/run.rb` checks the PhD research page and notes, the menu, the MSc table and the site editor's settings. GitHub runs it on every push (Actions → **Site tests**). A failure there doesn't stop the site from publishing; it tells you that something, such as a menu link to a page that doesn't exist, needs a look.

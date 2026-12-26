@@ -19,7 +19,7 @@ bundle exec ruby test/phd_research_test.rb  # one file
 
 - **Every code change comes with tests.** New feature: tests for it. Bug fix: first a test that fails because of the bug, then the fix. Run the whole suite before calling the work done, and report the result.
 - Never weaken or delete a test just to make it pass. If behavior changed on purpose, update the test and say so.
-- `phd_research_test.rb` covers the plugin and its include, `templates_test.rb` the menu, site list and MSc table with sample data, and `content_test.rb` the real menu, MSc data and site-editor settings.
+- `phd_research_test.rb` covers the plugin and its include, `phd_notes_test.rb` the numbered notes on the PhD page, `templates_test.rb` the menu, site list and MSc table with sample data, and `content_test.rb` the real menu, MSc data and site-editor settings.
 - The tests build throwaway sites in a temporary folder. No test may write to the repository, use the network, or include text from a real paper.
 
 ## Daily dev loop

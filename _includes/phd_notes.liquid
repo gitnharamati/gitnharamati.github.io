@@ -1,0 +1,109 @@
+{%- comment -%}
+  The notes in assets/MD/phd/, one at a time in a scrolling frame with numbered links above it.
+  Collected and rendered at build time by _plugins/phd_notes.rb.
+  Without JavaScript the frame holds every note and the numbers jump to them.
+  Use on a page with {% include phd_notes.liquid %}.
+{%- endcomment -%}
+{%- assign notes = site.data.phd_notes -%}
+{%- if notes.size > 0 %}
+  <style>
+    .phd-notes {
+      margin-top: 2rem;
+    }
+    .phd-notes-nav {
+      display: flex;
+      overflow-x: auto;
+      border: 1px solid var(--global-divider-color);
+      border-bottom: 0;
+    }
+    .phd-notes-nav a {
+      flex: 0 0 auto;
+      min-width: 3rem;
+      padding: 0.6rem 0.75rem;
+      text-align: center;
+      color: var(--global-text-color);
+      border-right: 1px solid var(--global-divider-color);
+    }
+    .phd-notes-nav a:hover {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+    .phd-notes-nav a:focus-visible {
+      outline: 2px solid var(--global-theme-color);
+      outline-offset: -2px;
+    }
+    .phd-notes-nav a[aria-current='true'] {
+      color: var(--global-bg-color);
+      background: var(--global-theme-color);
+    }
+    .phd-notes-frame {
+      position: relative;
+      height: 50vh;
+      overflow: auto;
+      padding: 1rem 1.25rem;
+      border: 1px solid var(--global-divider-color);
+      overflow-wrap: break-word;
+    }
+    .phd-notes-frame > [hidden] {
+      display: none !important;
+    }
+    .phd-notes-frame section {
+      overflow: visible;
+    }
+    .phd-notes-frame table {
+      display: block;
+      max-width: 100%;
+      overflow-x: auto;
+    }
+    .phd-notes-frame section > :first-child {
+      margin-top: 0;
+    }
+  </style>
+  <div class="phd-notes" id="phd-notes">
+    <nav class="phd-notes-nav" aria-label="Notes">
+      {%- for note in notes %}
+        <a href="#{{ note.id }}" title="{{ note.title | escape }}" aria-label="{{ note.number }}: {{ note.title | escape }}">{{ note.number }}</a>
+      {%- endfor %}
+    </nav>
+    <div class="phd-notes-frame" id="phd-notes-frame" tabindex="0" role="region" aria-label="Selected note">
+      {%- for note in notes %}
+        <section id="{{ note.id }}" aria-label="{{ note.title | escape }}">
+          {{ note.html }}
+        </section>
+      {%- endfor %}
+    </div>
+  </div>
+  <script>
+    (function () {
+      var frame = document.getElementById('phd-notes-frame');
+      var nav = document.querySelector('#phd-notes .phd-notes-nav');
+      var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+      function show(link) {
+        links.forEach(function (other) {
+          var current = other === link;
+          document.getElementById(other.hash.slice(1)).hidden = !current;
+          if (current) other.setAttribute('aria-current', 'true');
+          else other.removeAttribute('aria-current');
+        });
+        frame.scrollTop = 0;
+        frame.scrollLeft = 0;
+        var left = link.offsetLeft - nav.offsetLeft;
+        if (left < nav.scrollLeft || left + link.offsetWidth > nav.scrollLeft + nav.clientWidth) {
+          nav.scrollLeft = left - (nav.clientWidth - link.offsetWidth) / 2;
+        }
+      }
+      links.forEach(function (link) {
+        link.addEventListener('click', function (event) {
+          event.preventDefault();
+          show(link);
+          history.replaceState(null, '', link.hash);
+        });
+      });
+      show(
+        links.filter(function (link) {
+          return link.hash === location.hash;
+        })[0] || links[0]
+      );
+    })();
+  </script>
+{%- endif %}
