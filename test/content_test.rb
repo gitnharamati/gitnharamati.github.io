@@ -46,6 +46,10 @@ class ContentTest < Minitest::Test
     assert_includes menu.flat_map { |e| e["items"].to_a }.map { |i| i["url"] }, "https://democracyastray.blogspot.com/"
   end
 
+  def test_portfolio_link
+    assert_includes menu.map { |e| e["url"] }, "https://gitnharamati.github.io/portfolio/"
+  end
+
   def test_msc_courses
     courses = yaml("_data/msc.yml")["courses"]
     courses.each do |c|
