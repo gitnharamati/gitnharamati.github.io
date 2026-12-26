@@ -3,7 +3,7 @@ layout: page
 title: PhD
 permalink: /phd/
 editor: true
-description: My PhD project. First up, a review of AI ethics frameworks.
+description: Early notes towards a PhD on ethical AI. This page is still being written.
 ---
 
 ## Research library
