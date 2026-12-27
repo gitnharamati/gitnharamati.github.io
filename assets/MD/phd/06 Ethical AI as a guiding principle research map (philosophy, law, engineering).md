@@ -1,6 +1,6 @@
 # Ethical AI as a guiding principle: research map
 
-25 Dec 2026 · @Nir
+27 Dec 2026 · @Nir
 
 ## Scope and how to read this map
 
@@ -46,7 +46,7 @@ The literature splits into three strands. The first asks what AI does to the con
 
 ### 1c. Does AI change morality and moral philosophy themselves?
 
-- **Techno-moral change.** [Danaher and Sætra, “Mechanisms of techno-moral change: a taxonomy and overview”, *Ethical Theory and Moral Practice* 26(5):763–784 (2023)](https://doi.org/10.1007/s10677-023-10397-x) list six mechanisms in three groups: decisional (new options, changed decision costs), relational (new relationships, shifted burdens, shifted power) and perceptual (changed moral perception). They study social morality, not whether right and wrong themselves change \[read in full; updated Dec 25\]. [Hopster and colleagues, “Pistols, pills, pork and ploughs: the structure of technomoral revolutions”, *Inquiry* (2022)](https://research.tudelft.nl/files/126574472/0020174X.2022.pdf) define a technomoral revolution as radical society-level change in moral practices in which technology plays a noteworthy role. They name five roles for technology, such as changing payoffs and destabilising norms, and reject the view that technology alone drives change; AI is not discussed \[read in full; updated Dec 25\]. Hopster’s [reply to Danaher and Sætra](https://philarchive.org/rec/HOPCMI) adds conceptual change as a mechanism \[search record\].
+- **Techno-moral change.** [Danaher and Sætra, “Mechanisms of techno-moral change: a taxonomy and overview”, *Ethical Theory and Moral Practice* 26(5):763–784 (2023)](https://doi.org/10.1007/s10677-023-10397-x) list six mechanisms in three groups: decisional (new options, changed decision costs), relational (new relationships, shifted burdens, shifted power) and perceptual (changed moral perception). They study social morality, not whether right and wrong themselves change \[read in full; updated Dec 25\]. [Hopster and colleagues, “Pistols, pills, pork and ploughs: the structure of technomoral revolutions”, *Inquiry* (2022)](https://research.tudelft.nl/files/126574472/0020174X.2022.pdf) define a technomoral revolution as radical society-level change in moral practices in which technology plays a noteworthy role. They name five roles for technology, such as changing payoffs and destabilising norms, and reject the view that technology alone drives change; AI is not discussed \[read in full; updated Dec 25\]. Hopster’s [reply to Danaher and Sætra](https://philarchive.org/rec/HOPCMI), by Hopster, Rueda and Hillenbrink (2025), treats concepts as mediators of moral change and declines to add conceptual change as a fourth mechanism \[read in full; corrected Dec 26\].
 - **Moral deskilling.** [Vallor, “Moral deskilling and upskilling in a new machine age: reflections on the ambiguous future of character”, *Philosophy & Technology* 28(1):107–124 (2015)](https://doi.org/10.1007/s13347-014-0156-9) asks whether machines erode the moral skills that practical wisdom needs, and whether they might also build them, with examples from automated weapons, new media and social robots \[abstract; no open full text found; updated Dec 25\]. Her *Technology and the Virtues* (Oxford UP, 2016) builds a technomoral virtue ethics \[not re-checked\].
 - **AI as moral advisor or ethicist.** Giubilini and Savulescu, “The artificial moral advisor”, *Philosophy & Technology* 31 (2018), defend AI as an aid to ideal-observer reasoning \[not re-checked\]. [Dillion and colleagues, “AI language model rivals expert ethicist in perceived moral expertise”, *Scientific Reports* (2025)](https://psychology.osu.edu/research/recent-publications/ai-language-model-rivals-expert-ethicist-perceived-moral-expertise) find people rate GPT-4o’s moral advice as highly as an ethicist’s \[search record\]. [Snoswell and colleagues, “Beyond Verdicts: Evaluating Language Model Moral Competence”](https://philarchive.org/archive/SNOBVE) argue that tests of verdicts miss moral reasoning \[search record\].
 - **Opacity and moral knowledge.** Creel, “Transparency in complex computational systems”, *Philosophy of Science* 87(4) (2020), and Durán and Formanek, “Grounds for trust”, *Minds and Machines* 28 (2018), ask when we may rely on outputs we cannot inspect, which bears on accepting AI moral advice \[not re-checked\].
@@ -55,7 +55,85 @@ The literature splits into three strands. The first asks what AI does to the con
 
 - **Settled:** there is no agreed definition of intelligence, and engineering and law have both adopted performance-based ones. That some responsibility gap arises with learning systems is widely accepted, though its size is not.
 - **Contested:** whether language models understand anything; whether orthogonality holds once intelligence includes evaluating goals; whether AI can be a moral agent or patient; whether responsibility gaps are new.
-- **Thin:** work on how AI changes moral philosophy as a discipline, rather than applying moral philosophy to AI; the full texts of Danaher and Sætra and of Hopster confirm both concern moral practice rather than moral theory, and neither treats language models. Also thin: empirical evidence of moral deskilling, and work linking how intelligence is defined to what ethical duties follow.
+- **Thin:** work on how AI changes moral philosophy as a discipline, rather than applying moral philosophy to AI; the full texts of Danaher and Sætra and of Hopster confirm both concern moral practice rather than moral theory, and neither treats language models. Also thin: empirical evidence of moral deskilling, and work linking how intelligence is defined to what ethical duties follow. The Dec 26 section below looks at this strand more closely.
+
+## Dec 26, 2026: does AI change moral philosophy itself? A closer look
+
+Published work says AI is changing moral concepts and moral practice, while claims that it changes moral theory itself are few and conditional. The concepts most often said to be disrupted are agency, responsibility, authorship, personhood and personal identity. The only explicit arguments that moral theories must be rebuilt rest on possible future systems, such as copyable digital minds or AI of debatable personhood, not on today’s models. This section adds 29 works found and read on Dec 26, 2026; it deepens 1c and corrects one entry there.
+
+Checking marks here refer to Dec 26: \[read in full\] and \[read in part\] mean an open copy was read that day through a page-fetching tool that returns a summary of the page rather than the raw text. One quote it supplied did not appear in the paper, so this section quotes only the two passages checked directly against the texts.
+
+### Five positions
+
+**1. AI strains moral theory itself.** Shulman and Bostrom argue that digital minds could be “super-beneficiaries” that turn resources into well-being far more efficiently than humans, through cheap copying, speed and easily met preferences. Applied naively, norms most theories accept, such as one person one vote, non-discriminatory transfers and reproductive freedom, would then turn out badly for humans, so they call for reforming moral norms and institutions. Schwitzgebel argues that systems of debatable personhood would leave us choosing between denying rights to possible persons and sacrificing human interests. He writes that “Our ethical intuitions and the philosophical systems that grow out of them arose in a particular context,” one with a single species of persons, and hopes “ethics will adapt, as physics did adapt.” Lu (2026) argues that if AI ever has ethics of its own, cognitivism, error theory, relativism and realism “may require substantial refinement, reconstruction, or reconceptualisation”; the paper does not claim any current AI meets that threshold. Register (2025) finds that no existing theory of personal identity tells us how to count or track AI moral patients.
+
+**2. AI disrupts moral concepts, which then need adapting.** This is the largest group. Hopster and colleagues (2023) define conceptual disruption as a challenge to a concept’s meaning that may prompt its revision, in three kinds: gaps, overlaps and misalignments. Hopster and Löhr (2023) treat calling language models “agents” as a misalignment, warn that the label can let developers shift responsibility away from themselves, and argue that conceptual engineering here usually aims to keep concepts working (adaptation), not to make them morally better (amelioration). Hermann (2025) uses ChatGPT and student authorship as a case where disruption creates deep moral disagreement, which collective “moral articulation” can turn into moral progress. Porsdam Mann and colleagues (2023) argue that generative AI makes blame easy and credit hard: users can be blamed for harmful outputs through negligence, but earn little praise for low-effort good ones, which existing responsibility theory does not fully handle.
+
+**3. The concepts hold; only practices are strained.** Van Woudenberg, Ranalli and Bracker (2024) argue that ChatGPT is not an author and that the concept of authorship should stay as it is, while granting that praise, blame and answerability break down in practice. Keshet (2026, preprint) argues that stochastic sampling is not choosing, so responsibility stays with humans. Monti (2026) calls language models “linguistic machines” without communicative agency in Habermas’s sense, and warns of “linguistic value capture”, their pull on our evaluative vocabulary.
+
+**4. AI changes moral method, not moral substance.** Awad and colleagues (2022) propose “computational ethics”: stating moral theories precisely enough to program, and adjusting principles and measured intuitions until they cohere (a computational reflective equilibrium). They say formalising exposes how vague current theories are and that programming machines forces principles to be clarified, but they do not aim to replace moral philosophy. Klincewicz and Frank (2018) and Robinson (2024) show the same pressure from the engineering side: building a moral-advice AI forces a choice between realism and anti-realism, or between theory, compromise and treating disagreement as evidence.
+
+**5. AI changes moral practice and moral skill.** In Krügel and colleagues’ experiments (2023 and 2025), advice attributed to ChatGPT shifted people’s trolley judgments as much as advice from a human “moral advisor”, whether or not it gave reasons, and most participants underestimated its influence. Dillion and colleagues (2025) report that Americans rated GPT-4o’s moral advice slightly above a newspaper ethicist’s. Ferdman (2025) argues that AI-mediated deliberation could deskill the civic habits public reason relies on. ProgressGym (2024) and Vallor’s The AI Mirror (2024) both worry that systems trained on past data could entrench present values and block moral progress (“value lock-in”). Lara and Deckers (2020) propose a Socratic AI that questions the user instead of advising, to avoid deference and deskilling.
+
+The intelligence strand runs the other way. Cave (2020) and Blili-Hamelin, Hancox-Li and Smart (2024) argue that the concept of intelligence is value-laden, carrying a history of ranking people, and that this shapes AI and talk of artificial general intelligence. They ask for critical and participatory conceptions; they do not claim AI has revised the concept. Mitchell and Krakauer (1a) remain the only work in this map saying our concept of understanding may need extending.
+
+### Where they disagree
+
+- **Concept or theory.** None of the conceptual-disruption authors claims that a moral theory changes; Shulman and Bostrom, Schwitzgebel and Lu do, but only for possible future systems.
+- **Revise or keep.** Hopster and Löhr, and van Lier and Muñoz-Gil, would adapt agency for AI; van Woudenberg and colleagues and Keshet would keep the concepts fixed.
+- **What disruption is.** Marchiori and Scharp (2024) define it as a concept failing to work normally, rejecting Löhr’s uncertainty-based definition and replacing Hopster and colleagues’ “overlap” with “conflict”.
+- **Mechanism or mediator.** Hopster, Rueda and Hillenbrink (2025) reply that concepts mediate all of Danaher and Sætra’s mechanisms; they explicitly decline to add conceptual change as a fourth.
+- **Metaethical stance for AI.** Lu (2026) rejects Klincewicz and Frank’s fictionalism about rudimentary AI.
+- **Moral status.** Schwitzgebel advises not building systems of debatable personhood and doubts the relational accounts of Coeckelbergh and Gunkel; Long, Sebo and colleagues advise preparing welfare policies now under uncertainty.
+- **Advice.** Lara and Deckers reject Giubilini and Savulescu’s advisory model as encouraging deference.
+
+A challenge worth weighing: the strongest claims about theory change are thought experiments about systems that do not exist, while the evidence about existing models concerns practice. The strand is better described as “AI changes how moral concepts apply and how people reason” than as “AI changes moral philosophy”, unless one of the conditional arguments is taken up.
+
+### Works read on Dec 26
+
+| Work | Position | Checked |
+| --- | --- | --- |
+| [Shulman and Bostrom, “Sharing the World with Digital Minds”, in Rethinking Moral Status, Oxford UP (2021)](https://nickbostrom.com/papers/digital-minds.pdf) | 1. Theory strained | read in full (2020 draft) |
+| [Schwitzgebel, “The Full Rights Dilemma for A.I. Systems of Debatable Personhood”, Robonomics 4:32](https://arxiv.org/abs/2303.17509) | 1. Theory strained | read in full; quote checked; year of journal issue not confirmed |
+| [Schwitzgebel and Garza, “Designing AI with Rights, Consciousness, Self-Respect, and Freedom”, in Liao (ed.), Ethics of AI, Oxford UP (2020)](https://philpapers.org/archive/SCHDAW-10.pdf) | 1, mostly applies theory | read in full (proof copy) |
+| [Lu, “Meta-ethics and AI”, AI and Ethics 6:281 (2026)](https://arxiv.org/pdf/2609.01685) | 1. Theory strained, conditionally | read in full; quote checked |
+| [Register, “Individuating Artificial Moral Patients”, Philosophical Studies 182(11):3225–3246 (2025)](https://doi.org/10.1007/s11098-025-02409-6) | 1. Identity concepts strained | read in full |
+| [Long, Sebo and colleagues, “Taking AI Welfare Seriously” (2024, preprint)](https://arxiv.org/abs/2411.00986) | 1, applies theory under uncertainty | read in part (to the start of section 3) |
+| [Hopster and colleagues, “Conceptual Disruption and the Ethics of Technology”, ch. 6 in Ethics of Socially Disruptive Technologies, Open Book Publishers (2023)](https://books.openbookpublishers.com/10.11647/obp.0366.06.pdf) | 2. Concepts disrupted | read in full |
+| [Hopster and Löhr, “Conceptual Engineering and Philosophy of Technology: Amelioration or Adaptation?”, Philosophy & Technology 36:70 (2023)](https://link.springer.com/article/10.1007/s13347-023-00670-3) | 2. Concepts disrupted | read in full |
+| [Marchiori and Scharp, “What is conceptual disruption?”, Ethics and Information Technology 26:18 (2024)](https://link.springer.com/article/10.1007/s10676-024-09749-7) | 2. Definition | read in full |
+| [Hermann, “Moral certainty, deep disagreement, and disruption”, Synthese 205:103 (2025)](https://link.springer.com/article/10.1007/s11229-025-04948-1) | 2. Concepts disrupted | read in full |
+| [Hopster, Rueda and Hillenbrink, “Conceptual Mediation in Technomoral Change: Reply to Danaher and Sætra”, Ethical Theory and Moral Practice (2025)](https://doi.org/10.1007/s10677-025-10481-4) | 2. Concepts as mediators | read in full (accepted version) |
+| [Porsdam Mann and colleagues, “Generative AI entails a credit–blame asymmetry”, Nature Machine Intelligence 5:472–475 (2023)](https://www.nature.com/articles/s42256-023-00653-1) | 2. Credit and blame | read in full (accepted manuscript) |
+| [van Lier and Muñoz-Gil, “Artificial Agency and Large Language Models” (2024, preprint)](https://arxiv.org/abs/2407.16190) | 2. Agency redefined | read in full |
+| [van Woudenberg, Ranalli and Bracker, “Authorship and ChatGPT: a Conservative View”, Philosophy & Technology 37:34 (2024)](https://doi.org/10.1007/s13347-024-00715-1) | 3. Concepts hold | read in full |
+| [Keshet, “Why Sampling Is Not Choosing” (2026, preprint)](https://arxiv.org/abs/2606.13441) | 3. Concepts hold | read in full |
+| [Monti, “On the Discourse Ethics of Large Language Models”, Philosophy of AI 2:61–79 (2026)](https://doi.org/10.18716/ojs/phai/2026.3570) | 3. Practice strained | read in full |
+| [Awad and colleagues, “Computational ethics”, Trends in Cognitive Sciences 26(5):388–405 (2022)](https://ore.exeter.ac.uk/rest/bitstreams/185221/retrieve) | 4. Method | read in part (body, not the end matter) |
+| [Klincewicz and Frank, “Making Metaethics Work for AI: Realism and Anti-Realism”, Robophilosophy 2018, IOS Press](https://philarchive.org/archive/KLIMMW-2v2) | 4. Metaethics applied | read in full |
+| [Robinson, “Moral disagreement and artificial intelligence”, AI & Society 39:2425–2438 (2024)](https://link.springer.com/article/10.1007/s00146-023-01697-y) | 4. Metaethics applied | read in full |
+| [Wang and colleagues, “Possibilities and challenges in the moral growth of large language models”, Ethics and Information Technology 27:9 (2025)](https://link.springer.com/article/10.1007/s10676-024-09818-x) | Applies Dewey to model training | read in full |
+| [Krügel, Ostermaier and Uhl, “ChatGPT’s inconsistent moral advice influences users’ judgment”, Scientific Reports 13:4569 (2023)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10079665/) | 5. Practice | read in full |
+| [Krügel, Ostermaier and Uhl, “ChatGPT’s advice drives moral judgments with or without justification” (2025, preprint)](https://arxiv.org/abs/2501.01897) | 5. Practice | read in part (design and results) |
+| [Dillion and colleagues, “AI language model rivals expert ethicist in perceived moral expertise”, Scientific Reports 15 (2025)](https://doi.org/10.1038/s41598-025-86510-0) | 5. Practice | abstract |
+| [Ferdman, “AI, Deskilling, and the Prospects for Public Reason”, Minds and Machines 35:38 (2025)](https://doi.org/10.1007/s11023-025-09737-w) | 5. Moral skill | read in full |
+| [Lara and Deckers, “Artificial Intelligence as a Socratic Assistant for Moral Enhancement”, Neuroethics 13:275–287 (2020)](https://doi.org/10.1007/s12152-019-09401-y) | 5. Moral skill | read in full |
+| [Qiu and colleagues, “ProgressGym: Alignment with a Millennium of Moral Progress”, NeurIPS 2024](https://arxiv.org/abs/2406.20087) | 5. Moral progress | read in part (to the data sections) |
+| Vallor, The AI Mirror, Oxford UP (2024) | 5. Moral progress | a review only (Critical Inquiry, Dec 2025) |
+| [Cave, “The Problem with Intelligence: Its Value-Laden History and the Future of AI”, AIES 2020, pp. 29–35](https://www.aies-conference.com/2020/wp-content/papers/147.pdf) | Intelligence concept shapes AI | read in full |
+| [Blili-Hamelin, Hancox-Li and Smart, “Unsocial Intelligence: An Investigation of the Assumptions of AGI Discourse” (2024)](https://arxiv.org/abs/2401.13142) | Intelligence concept shapes AI | read in full (arXiv; AIES 2024 listing not confirmed) |
+
+### What stays thin
+
+- **Normative theories themselves.** No sustained work asks whether AI changes consequentialism, deontology or virtue ethics as theories, beyond the pressure from digital minds on population ethics and equal consideration.
+- **Language models specifically.** Of the conceptual-disruption works, only Hopster and Löhr and Hermann treat language models in substance.
+- **Metaethics.** Lu (2026) is the one recent paper arguing metaethics must change, and no replies to it were found.
+- **Long-term moral deskilling.** The experiments show influence on one-off judgments; no study tracks moral skill over time.
+- **AI changing the concept of intelligence.** Critics show how the concept shapes AI, not the reverse; only Mitchell and Krakauer argue a concept may need extending.
+- **Moral progress.** Apart from Hermann, Vallor and an engineering benchmark (ProgressGym), little philosophical work asks whether AI helps or blocks moral progress.
+- **Traditions beyond analytic Western philosophy.** Searches were in English and found almost nothing from other traditions on this strand.
+
+Not read in full: Dillion and colleagues (abstract only), Vallor’s The AI Mirror (a review only), and in part Long and colleagues, Awad and colleagues, Krügel and colleagues (2025) and ProgressGym. One further Ethics and Information Technology article on generative AI and conceptual disruption (doi 10.1007/s10676-024-09804-3) could not be opened; its title and authors are unknown.
 
 ## Question 2: law and the minimal framework
 
@@ -130,6 +208,61 @@ The technical literature does not treat this as an either/or. Values are trained
 - **Contested:** whether training produces values or only behaviour (Josifović; the alignment-faking results); whether written constitutions or learned preferences should carry the values; how much capability run-time defences such as CaMeL cost.
 - **Thin:** direct comparisons of training versus retrieval for ethical behaviour; the one comparison found (Guan et al.) covers safety-policy compliance and favours training. Almost every robustness paper here tests refusal or security, not values, and value-retrieval methods like ValuesRAG have not been tested for robustness. Work tying any of these methods to a legal duty, such as the EU AI Act’s robustness requirement for high-risk systems, is also thin.
 
+## Dec 27, 2026: training versus retrieval, a closer look
+
+Direct comparisons are still few, and none tests ethical behaviour broadly. The ones found cover safety refusals, security, instruction following, content moderation and one game-theory task. Where both were tested on the same goal, training was more reliable; supplying values at run time came close on single-turn ratings and is easier to change and inspect. Most recent systems use the written value text twice, as training data and as run-time input.
+
+### Direct comparisons
+
+| Work | What was compared | What it found | How read |
+| --- | --- | --- | --- |
+| [Guan et al., “Deliberative Alignment” (2024)](https://arxiv.org/abs/2412.16339) | Safety policy trained in versus given in the prompt | Training more reliable; safety-policy compliance only | Read in full (Dec 25) |
+| [Wallace et al., “The Instruction Hierarchy” (2024)](https://arxiv.org/abs/2404.13208) | Instruction ranking trained in versus stated in the prompt | Training did much better; security only | Read in full (Dec 25) |
+| [Lin et al., “The Unlocking Spell on Base LLMs” (URIAL), arXiv:2312.01552](https://arxiv.org/abs/2312.01552) | A system prompt plus three examples on untuned base models versus their SFT and RLHF versions | Llama-2-70B with the prompt averaged 4.74 of 5 against 4.67 for its RLHF version; safety 4.96 against 5.00. Llama-2-7B scored 4.29 on safety against 5.00, rising to 4.97 with eight examples. GPT-4 as judge; no attacks tested | Main results read; venue not checked |
+| [Zhao et al., “Is In-Context Learning Sufficient for Instruction Following in LLMs?”, NeurIPS 2024](https://arxiv.org/abs/2405.19874) | The same prompting method versus instruction fine-tuning on newer models | Prompting trailed fine-tuning, e.g. Llama-3.1-8B scored 6.13 against 8.00 on MT-Bench, and fell further behind in multi-turn chat. Safety not measured | Main results read |
+| [Tennant, Hailes and Musolesi, “Moral alignment for LLM agents”, ICLR 2025](https://www.mircomusolesi.org/papers/iclr25_moral_alignment_llm_agents.pdf) | Fine-tuning with deontological or utilitarian rewards in the iterated prisoner’s dilemma, with a prompting baseline | Trained agents learned the moral rule and partly unlearned selfish play. The prompting baseline could not be scored because untuned models rarely gave valid moves. Small model (Gemma2-2b), matrix games only | Read in large part |
+| [OpenAI, “Introducing gpt-oss-safeguard” (Oct 29, 2025)](https://openai.com/index/introducing-gpt-oss-safeguard/) | A classifier that reads a policy supplied at inference versus classifiers trained on a fixed policy | Policies can change without retraining. OpenAI says classifiers trained on tens of thousands of labelled examples can still do better on complex risks, and that the model is slow and costly to run. No figures given | Company blog read |
+| [Chen and Zhang, “Case Law Grounding”, Collective Intelligence 2025](https://arxiv.org/abs/2310.07019) | Two run-time forms: retrieved precedent cases versus written guidelines alone | Precedents raised LLM accuracy by 20.8 to 32.9 points in 4 of 5 groups (content moderation and toxicity); no difference on r/AmItheAsshole | Read in large part |
+
+The pattern: training won on safety rules, security and multi-turn instruction following; run-time supply came close on single-turn helpfulness and safety ratings at 70B scale. Among run-time forms, retrieved concrete cases beat written rules. No study compares the two for moral judgment, fairness or value pluralism.
+
+### Hybrid approaches
+
+- **Train with the text, then drop it:** Deliberative Alignment uses a written policy in training and removes it from the prompt at answer time.
+- **Retrieved guidelines plus fine-tuning:** [Luo et al., “Guide-Align” (2024)](https://arxiv.org/abs/2403.11838) retrieves input-specific guidelines from a library of about 33,000 and prepends them. They raised Vicuna’s harmless-answer rate from 94.4% to 97.9% and GPT-4’s from 97.6% to 99.7%. The same guidelines trained LLaMA-2-13B (“Labrador”), which scored 98.1% with none supplied. The authors flag that malicious guidelines could be injected and did not test it \[read in large part; a NAACL 2024 listing not checked\].
+- **Principles written per question:** [Zhan et al., “SPRI”](https://arxiv.org/abs/2502.03397), listed at ICML 2025, has the model draft principles for each input and a critic refine them. It gained about 6.1% in alignment and 8.4% in empathy on an emotional-support task of 30 posts, judged by GPT-4. Its outputs also served as fine-tuning data \[read in large part\].
+- **A policy reader backed by fast trained filters:** OpenAI runs gpt-oss-safeguard behind smaller trained classifiers that pick what it reviews.
+- **A constitution turned into run-time classifiers:** Constitutional Classifiers, already in Question 3, use a written constitution to make training data for classifiers that act at run time.
+
+None of these hybrids was tested against a poisoned or tampered value library.
+
+### Robustness: removing trained values versus poisoning retrieved ones
+
+| Work | Layer attacked | What it found | How read |
+| --- | --- | --- | --- |
+| [Qi et al., “Fine-tuning aligned language models compromises safety”, ICLR 2024](https://arxiv.org/abs/2310.03693) | Trained | Ten adversarial examples, costing under $0.20 through OpenAI’s API, removed GPT-3.5 Turbo’s safety behaviour; benign fine-tuning also weakened it | Abstract only |
+| [Arditi et al., “Refusal in language models is mediated by a single direction”, NeurIPS 2024](https://proceedings.neurips.cc/paper_files/paper/2024/hash/f545448535dfde4f9786555403ab7c49-Abstract.html) | Trained | In 13 open models refusal sits in one internal direction; a rank-one weight edit removes it | Abstract only |
+| [Anil et al., “Many-shot jailbreaking”, NeurIPS 2024](https://proceedings.neurips.cc/paper_files/paper/2024/hash/ea456e232efb72d261715e33ce25f208-Abstract.html) | Trained, via the prompt | Hundreds of in-context examples override safety training, with success following a power law | Abstract only |
+| [Hubinger et al., “Sleeper Agents” (2024)](https://arxiv.org/abs/2401.05566) | Trained | A backdoor survived supervised fine-tuning, RL and adversarial training; adversarial training taught the model to hide it | Abstract only |
+| [Tamirisa et al., “Tamper-resistant safeguards for open-weight LLMs”, ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/fc49a629d33bc2461ed7a715ce44da68-Abstract-Conference.html) | Trained (defence) | Safeguards held through hundreds of fine-tuning steps while keeping capabilities | Abstract only |
+| [Zou et al., “PoisonedRAG”, USENIX Security 2025](https://www.usenix.org/conference/usenixsecurity25/presentation/zou-poisonedrag) | Retrieved | Five planted texts per target question, in a store of millions, steered about 90% of answers; tested defences were insufficient | Abstract only |
+| [An, Zhang and Dredze, “RAG LLMs are not safer” (2025)](https://arxiv.org/abs/2504.18041) | Retrieved, no poisoning | Eight of 11 models gave more unsafe answers with retrieval; Llama-3-8B rose from 0.3% to 9.2%, and about 82% of its unsafe answers came with harmless documents | Read in large part |
+| [Solanki et al., “Knowledge base poisoning attacks and defense for policy-aware LLM-RAG” (2026)](https://arxiv.org/abs/2607.04379) | Retrieved rules | One planted rule in a 60-rule base corrupted the retrieved context in about 85% of prompts, without knowing the queries. Their detector caught every planted rule on this dataset. Operational mission rules, not ethics; one simulated scenario | Read in large part |
+| [Wu and Saxena, “Epistemic Bias Injection” (2025)](https://arxiv.org/abs/2512.00804) | Retrieved opinion | Accurate but one-sided passages shifted answers on contested questions in Llama-3-8B, a DeepSeek model and GPT-4.1, and fact-checking did not catch them. Their filter cut the bias about 6.3 times | Read in full |
+| [van Nuenen and Sachdeva, “The fragility of moral judgment in LLMs” (2026)](https://arxiv.org/abs/2603.05651) | Context, no poisoning | Changing the narrator’s point of view flipped moral verdicts in 24.3% of 2,939 dilemmas across four models; persuasion cues shifted them in one direction | Summary page only |
+| [Xiang et al., “Certifiably robust RAG against retrieval corruption” (2024)](https://arxiv.org/abs/2405.15556) | Retrieved (defence) | Answers from separate groups of passages are combined, giving a proven floor on quality against a bounded number of planted passages | Abstract only; listed at ICML 2024 |
+
+Both layers fall to cheap attacks, but to different attackers. Trained values fall to whoever can fine-tune or edit the weights, or send a very long prompt. Retrieved values fall to whoever can write into the source, with no access to the model. My reading across these separate studies, which no paper tests directly: retrieved poison can be found and deleted, and certified defences exist, while trained-in poison can survive further training (Sleeper Agents), though the 250-document backdoor in Question 3 was removed by safety fine-tuning. Retrieval also shifts trained behaviour when nothing is poisoned (An et al.; van Nuenen and Sachdeva). For value retrieval, Wu and Saxena matter most: the poison need not be false, only one-sided.
+
+### What stays thin
+
+- A head-to-head test of training versus retrieval for ethical behaviour, with the same base model, the same values and the same attacks.
+- Poisoning of a value or ethics library. The nearest work covers operational rules (Solanki et al.) and opinions on contested questions (Wu and Saxena), both next to your capstone on RAG poisoning detection.
+- Measurement. Nearly every result here uses GPT-4 or a similar model as judge, with small human checks or none.
+- Cost. Run-time supply is paid on every answer (URIAL adds about 1,000 tokens; SPRI takes four to six model calls; OpenAI calls its policy reader compute-heavy), while training is paid once; no work compares them.
+- Law. None of the works read links the choice to a legal duty such as the EU AI Act’s robustness requirement, or to auditability.
+- Coverage. Searches covered arXiv, conference and company pages, not library databases; seven entries rest on abstracts only and one on a summary page, as marked.
+
 ## Where the three perspectives meet
 
 Four topics come up in all three literatures, usually without the authors citing each other.
@@ -158,7 +291,7 @@ Gabriel (2020) was read in full and Guha et al. in part on Dec 25; Mökander and
 
 The thinnest areas, across all three questions:
 
-1. **AI’s effect on moral philosophy itself**, as opposed to moral philosophy applied to AI. Techno-moral change (Danaher and Sætra; Hopster) and moral deskilling (Vallor) are the main threads, and little of it is about language models specifically.
+1. **AI’s effect on moral philosophy itself**, as opposed to moral philosophy applied to AI. Techno-moral change (Danaher and Sætra; Hopster) and moral deskilling (Vallor) are the main threads, and little of it is about language models specifically. The Dec 26 section finds that published work argues for changes to moral concepts and practice far more than to moral theories.
 2. **What a minimal legal framework would contain.** Most scholarship argues for more or less regulation; Guha et al. and Mittelstadt come closest to naming concrete duties, and Kaminski lists what risk regulation leaves out.
 3. **Training versus retrieval for ethical behaviour.** The one direct comparison found, Deliberative Alignment, covers safety-policy compliance and favours training; comparisons for values are missing, and value-retrieval methods have not been tested against poisoning.
 4. **Evidence that any framework reduces harm**, as your Dec 20 review also found.
