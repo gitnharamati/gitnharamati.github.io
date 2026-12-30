@@ -4,8 +4,8 @@ permalink: /blog/musings/
 title: Personal musings
 # The top menu is set in _data/navigation.json
 ---
-<!-- Posts with "categories: musings" in their front matter appear here. -->
 
+<!-- Posts with "categories: musings" in their front matter appear here. -->
 
 <div class="post">
 

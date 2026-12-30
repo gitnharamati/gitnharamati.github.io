@@ -4,8 +4,8 @@ permalink: /blog/politics/
 title: Politics & policy
 # The top menu is set in _data/navigation.json
 ---
-<!-- Posts with "categories: politics" in their front matter appear here. -->
 
+<!-- Posts with "categories: politics" in their front matter appear here. -->
 
 <div class="post">
 

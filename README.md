@@ -9,40 +9,46 @@ The theme's own guides are in `docs/` (start with `docs/QUICKSTART.md` and `docs
 2. In the repo: **Settings → Actions → General → Workflow permissions → Read and write permissions → Save**.
 3. In `_config.yml`, set `url: https://YOUR-GITHUB-USERNAME.github.io` (keep `baseurl:` empty). In `_data/socials.yml`, fill in your email and usernames. Commit.
 4. Wait for the **Deploy site** action to finish (Actions tab, about 4 minutes).
-5. **Settings → Pages → Build and deployment**: Source = *Deploy from a branch*, Branch = **gh-pages**. Your site appears at `https://YOUR-GITHUB-USERNAME.github.io` a minute later.
+5. **Settings → Pages → Build and deployment**: Source = _Deploy from a branch_, Branch = **gh-pages**. Your site appears at `https://YOUR-GITHUB-USERNAME.github.io` a minute later.
 
 Optional custom domain (about $10–20/year): add it under Settings → Pages and set `url:` to it.
 
 ## Where things live
 
-| To change | Edit |
-|---|---|
-| **Top menu** (order, names, dropdowns) | `_data/navigation.json` (see below) |
-| Name, description, footer, site URL | `_config.yml` (top section) |
-| Home page bio and photo | `_pages/about.md`, `assets/img/prof_pic.jpg` |
-| Social / contact links | `_data/socials.yml` |
-| Blog posts | add `_posts/YYYY-MM-DD-title.md` (copy an existing one). `categories: politics` puts it in Politics & policy, `categories: musings` in Personal musings |
-| Show your Blogger posts in the politics blog | uncomment the Blogger lines under `external_sources` in `_config.yml` and add your blog address |
-| Blog topic links | `display_tags` / `display_categories` in `_config.yml` |
-| Projects | one file per project in `_projects/` (`category:` must be data, research or web, or edit `_pages/projects.md`) |
-| MSc page numbers, milestones, courses | `_data/msc.yml` |
-| MSc research log / home-page news | add a file to `_news/`; start the text with `MSc:` to also show it on the MSc page |
-| Accent colour | see `docs/CUSTOMIZE.md` → "Changing theme color" |
+| To change                                    | Edit                                                                                                                                                    |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Top menu** (order, names, dropdowns)       | `_data/navigation.json` (see below)                                                                                                                     |
+| Name, description, footer, site URL          | `_config.yml` (top section)                                                                                                                             |
+| Home page bio and photo                      | `_pages/about.md`, `assets/img/prof_pic.jpg`                                                                                                            |
+| Social / contact links                       | `_data/socials.yml`                                                                                                                                     |
+| Blog posts                                   | add `_posts/YYYY-MM-DD-title.md` (copy an existing one). `categories: politics` puts it in Politics & policy, `categories: musings` in Personal musings |
+| Show your Blogger posts in the politics blog | uncomment the Blogger lines under `external_sources` in `_config.yml` and add your blog address                                                         |
+| Blog topic links                             | `display_tags` / `display_categories` in `_config.yml`                                                                                                  |
+| Projects                                     | one file per project in `_projects/` (`category:` must be data, research or web, or edit `_pages/projects.md`)                                          |
+| MSc page numbers, milestones, courses        | `_data/msc.yml`                                                                                                                                         |
+| MSc research log / home-page news            | add a file to `_news/`; start the text with `MSc:` to also show it on the MSc page                                                                      |
+| Accent colour                                | see `docs/CUSTOMIZE.md` → "Changing theme color"                                                                                                        |
 
 ## The top menu
 
 Every item in the top bar comes from `_data/navigation.json`; page front matter (`nav: true`) is ignored. Example:
 
 ```json
-{ "menu": [
-  { "title": "about", "url": "/" },
-  { "title": "blog", "items": [
-      { "title": "politics & policy", "url": "/blog/politics/" },
-      { "title": "personal musings", "url": "/blog/musings/" },
-      { "title": "divider" },
-      { "title": "all posts", "url": "/blog/" } ] },
-  { "title": "projects", "url": "/projects/" }
-] }
+{
+  "menu": [
+    { "title": "about", "url": "/" },
+    {
+      "title": "blog",
+      "items": [
+        { "title": "politics & policy", "url": "/blog/politics/" },
+        { "title": "personal musings", "url": "/blog/musings/" },
+        { "title": "divider" },
+        { "title": "all posts", "url": "/blog/" }
+      ]
+    },
+    { "title": "projects", "url": "/projects/" }
+  ]
+}
 ```
 
 - An entry with **2 or more items becomes a dropdown**. With exactly 1 item it is a plain link. This works for any menu word, not just blog.

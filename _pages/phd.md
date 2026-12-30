@@ -10,10 +10,9 @@ description: Early notes towards a PhD on ethical AI. This page is still being w
 
 {% include phd_notes.liquid %}
 ---
+
 ---
 
 Papers and sources for the PhD project. Links open in a new tab.
 
 {% include phd_research.liquid %}
-
-

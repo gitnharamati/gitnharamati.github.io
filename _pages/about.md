@@ -7,7 +7,7 @@ profile:
   align: right
   image: portraits/portrait_001.webp
   image_circular: true
-  more_info: ''
+  more_info: ""
 selected_papers: false
 social: true
 announcements:

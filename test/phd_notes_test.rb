@@ -88,9 +88,10 @@ class PhdNotesTest < Minitest::Test
     refute_includes html, "phd-notes-frame"
   end
 
-  def test_phd_page_shows_the_library_then_the_notes_and_nothing_else
+  def test_phd_page_shows_the_notes_then_the_library_and_nothing_after
     text = File.read(File.join(ROOT, "_pages/phd.md"), encoding: "UTF-8")
-    assert_match(/{% include phd_research.liquid %}\s+{% include phd_notes.liquid %}\s*\z/, text)
+    assert_equal %w[phd_notes.liquid phd_research.liquid], text.scan(/{%-?\s*include\s+(\S+)/).flatten
+    assert_match(/{% include phd_research.liquid %}\s*\z/, text)
   end
 
   def test_the_sites_own_notes_are_numbered
