@@ -4,7 +4,7 @@
   }
 </style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%93%9D&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://gitnharamati.github.io/projects/1_northstar-trust-agent/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
-  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Nir Haramati </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">About </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown-2" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">Blog(s) </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown-2"> <a class="dropdown-item " href="/blog/politics/">politics &amp; policy</a> <a class="dropdown-item " href="https://democracyastray.blogspot.com/" target="_blank" rel="noopener">Democracy gone Astray</a> <a class="dropdown-item " href="/blog/musings/">personal musings</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/blog/">all posts</a> </div> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">Projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="https://gitnharamati.github.io/portfolio/" target="_blank" rel="noopener">Portfolio </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown-5" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">Academic </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown-5"> <a class="dropdown-item " href="/msc/">MSc</a> <a class="dropdown-item " href="/phd/">PhD</a> </div> </li> <li class="nav-item "> <a class="nav-link" href="/papers/">Papers </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">NorthStar Trust Agent</h1> <p class="post-description">An AI agent that stops poisoned documents from reaching a company assistant's answers.</p> </header> <article> <p>Capstone project for Applied AI Agents for Cybersecurity Operations at Laurentian University, built with Group 11B in Fall 2026.</p> <p>Company assistants answer from a knowledge base, so a fake memo slipped into it can end up repeated as advice. Our agent checks how far each retrieved document can be trusted, explains its decision with evidence, and sends sensitive recommendations to a human analyst for approval.</p> <p>On our test questions it cut attacks that reached the answer from 85% to 0%. On new attacks written after the rules were frozen it caught about half, and the write-up is honest about that limit.</p> <p><strong>Built with:</strong> Python, retrieval-augmented generation, Gradio dashboard.</p> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Nir Haramati. Views are my own. Built with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a>, hosted free on <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Nir Haramati </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">About </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown-2" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">Blog(s) </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown-2"> <a class="dropdown-item " href="/blog/politics/">politics &amp; policy</a> <a class="dropdown-item " href="https://democracyastray.blogspot.com/" target="_blank" rel="noopener">Democracy gone Astray</a> <a class="dropdown-item " href="/blog/musings/">personal musings</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/blog/">all posts</a> </div> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">Projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="https://gitnharamati.github.io/portfolio/" target="_blank" rel="noopener">Portfolio </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown-5" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">Academic </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown-5"> <a class="dropdown-item " href="/msc/">MSc</a> <a class="dropdown-item " href="/phd/">PhD</a> </div> </li> <li class="nav-item "> <a class="nav-link" href="/papers/">Papers </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">NorthStar Trust Agent</h1> <p class="post-description">An AI agent that stops poisoned documents from reaching a company assistant's answers.</p> </header> <article> <p>Capstone project for Applied AI Agents for Cybersecurity Operations at Laurentian University, built with Group 11B in Fall 2026.</p> <p>Company assistants answer from a knowledge base, so a fake memo slipped into it can end up repeated as advice. Our agent checks how far each retrieved document can be trusted, explains its decision with evidence, and sends sensitive recommendations to a human analyst for approval.</p> <p>On our test questions it cut attacks that reached the answer from 85% to 0%. On new attacks written after the rules were frozen it caught about half, and the write-up is honest about that limit.</p> <p><strong>Built with:</strong> Python, retrieval-augmented generation, Gradio dashboard.</p> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2027 Nir Haramati. Views are my own. Built with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a>, hosted free on <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
@@ -22,114 +22,114 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "post-how-6g-technology-could-end-privacy-as-we-know-it",
+  },{id: "post-trump-taps-zeldin-as-acting-un-ambassador",
         
-          title: 'How 6G technology could end privacy as we know it <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'Trump taps Zeldin as acting UN ambassador <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "",
         section: "Posts",
         handler: () => {
           
-            window.open("https://democracyastray.blogspot.com/2026/12/how-6g-technology-could-end-privacy-as.html", "_blank");
+            window.open("https://democracyastray.blogspot.com/2027/01/trump-taps-zeldin-as-acting-un.html", "_blank");
           
         },
-      },{id: "post-cuba-strikes-underscore-vance-s-2028-challenge-trump",
+      },{id: "post-trump-speaks-with-putin-before-latest-holiday-ceasefire-in-russia-s-war-on-ukraine",
         
-          title: 'Cuba strikes underscore Vance’s 2028 challenge: Trump <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'Trump speaks with Putin before latest holiday ceasefire in Russia’s war on Ukraine... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "",
         section: "Posts",
         handler: () => {
           
-            window.open("https://democracyastray.blogspot.com/2026/12/cuba-strikes-underscore-vances-2028.html", "_blank");
+            window.open("https://democracyastray.blogspot.com/2027/01/trump-speaks-with-putin-before-latest.html", "_blank");
           
         },
-      },{id: "post-in-case-you-forgot-this-is-how-donald-trump-talked-to-women-this-year",
+      },{id: "post-trump-increases-tariffs-on-canadian-autos-and-auto-parts",
         
-          title: 'In Case You Forgot, This Is How Donald Trump Talked To Women This... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'Trump increases tariffs on Canadian autos and auto parts <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "",
         section: "Posts",
         handler: () => {
           
-            window.open("https://democracyastray.blogspot.com/2026/12/in-case-you-forgot-this-is-how-donald.html", "_blank");
+            window.open("https://democracyastray.blogspot.com/2027/01/trump-increases-tariffs-on-canadian.html", "_blank");
           
         },
-      },{id: "post-parents-are-sharing-how-they-really-feel-about-trump-accounts-and-they-39-re-not-holding-back",
+      },{id: "post-the-first-day-of-the-democratic-congress-will-go-like-this",
         
-          title: 'Parents Are Sharing How They Really Feel About ‘Trump Accounts’ — And They&#39;re... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'The first day of the Democratic Congress will go like this <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "",
         section: "Posts",
         handler: () => {
           
-            window.open("https://democracyastray.blogspot.com/2026/12/parents-are-sharing-how-they-really.html", "_blank");
+            window.open("https://democracyastray.blogspot.com/2027/01/the-first-day-of-democratic-congress.html", "_blank");
           
         },
-      },{id: "post-absolutely-no-defense-republican-ag-blasts-trump-doj-over-withheld-epstein-files",
+      },{id: "post-jeffries-remains-noncommittal-on-preserving-china-select-committee",
         
-          title: '‘Absolutely No Defense’: Republican AG Blasts Trump DOJ Over Withheld Epstein Files <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'Jeffries remains noncommittal on preserving China select committee <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "",
         section: "Posts",
         handler: () => {
           
-            window.open("https://democracyastray.blogspot.com/2026/12/absolutely-no-defense-republican-ag.html", "_blank");
+            window.open("https://democracyastray.blogspot.com/2027/01/jeffries-remains-noncommittal-on.html", "_blank");
           
         },
-      },{id: "post-obama-s-cuba-negotiator-ricardo-zúñiga-on-trump-s-airstrikes-it-s-a-recipe-for-unintended-escalation",
+      },{id: "post-39-handbrake-39-french-election-and-budget-talks-squeeze-lithuania-s-eu-presidency",
         
-          title: 'Obama’s Cuba negotiator Ricardo Zúñiga on Trump’s airstrikes: ‘It’s a recipe for unintended... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: '&#39;Handbrake&#39; French election and budget talks squeeze Lithuania’s EU presidency <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "",
         section: "Posts",
         handler: () => {
           
-            window.open("https://democracyastray.blogspot.com/2026/12/obamas-cuba-negotiator-ricardo-zuniga.html", "_blank");
+            window.open("https://democracyastray.blogspot.com/2027/01/handbrake-french-election-and-budget.html", "_blank");
           
         },
-      },{id: "post-trump-signs-bill-banning-chinese-car-sales-in-us-until-at-least-2042",
+      },{id: "post-ranking-all-the-democrats-definitely-probably-maybe-not-running-for-president",
         
-          title: 'Trump signs bill banning Chinese car sales in US until at least 2042... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'Ranking All the Democrats Definitely, Probably, Maybe Not Running for President <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "",
         section: "Posts",
         handler: () => {
           
-            window.open("https://democracyastray.blogspot.com/2026/12/trump-signs-bill-banning-chinese-car.html", "_blank");
+            window.open("https://democracyastray.blogspot.com/2027/01/ranking-all-democrats-definitely.html", "_blank");
           
         },
-      },{id: "post-key-planning-committee-holds-special-meeting-to-discuss-trump-s-pet-projects",
+      },{id: "post-a-treaty-to-ban-nuclear-weapons-takes-on-the-threat-of-artificial-intelligence",
         
-          title: 'Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "",
         section: "Posts",
         handler: () => {
           
-            window.open("https://democracyastray.blogspot.com/2026/12/key-planning-committee-holds-special.html", "_blank");
+            window.open("https://democracyastray.blogspot.com/2027/01/a-treaty-to-ban-nuclear-weapons-takes.html", "_blank");
           
         },
-      },{id: "post-epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
+      },{id: "post-the-tide-could-be-turning-against-america-s-era-of-vice",
         
-          title: 'Epstein allegedly trafficked woman from UK to New Mexico ranch, report says <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'The Tide Could Be Turning Against America’s Era Of Vice <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "",
         section: "Posts",
         handler: () => {
           
-            window.open("https://democracyastray.blogspot.com/2026/12/epstein-allegedly-trafficked-woman-from.html", "_blank");
+            window.open("https://democracyastray.blogspot.com/2027/01/the-tide-could-be-turning-against.html", "_blank");
           
         },
-      },{id: "post-iran-says-it-is-locked-and-loaded-after-reports-trump-is-planning-large-scale-attack",
+      },{id: "post-death-of-doctor-jailed-by-china-for-criticising-traditional-medicine-sparks-grief-and-anger",
         
-          title: 'Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'Death of doctor jailed by China for criticising traditional medicine sparks grief and... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "",
         section: "Posts",
         handler: () => {
           
-            window.open("https://democracyastray.blogspot.com/2026/12/iran-says-it-is-locked-and-loaded-after.html", "_blank");
+            window.open("https://democracyastray.blogspot.com/2027/01/death-of-doctor-jailed-by-china-for.html", "_blank");
           
         },
       },{id: "projects-northstar-trust-agent",
